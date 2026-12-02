@@ -4,6 +4,23 @@ A Python / CustomTkinter desktop app for organizing a digital closet, creating o
 combinations, and planning what to wear. The original student-team project won first
 place at a university hackathon; this repository now includes the rebuilt application source.
 
+## App screenshots
+
+Screenshots of the running version 2.0 desktop app with demo outfits.
+Click an image to see it at full size.
+
+[![Outfit Customizer home screen](docs/screenshots/home.png)](docs/screenshots/home.png)
+
+| Choose clothing | Customize a look |
+|---|---|
+| [![Closet with clothing categories and a live outfit preview](docs/screenshots/closet.png)](docs/screenshots/closet.png) | [![Wardrobe with a locked shirt and controls for changing other pieces](docs/screenshots/wardrobe.png)](docs/screenshots/wardrobe.png) |
+
+| Saved outfits | Plan for an occasion |
+|---|---|
+| [![Three saved outfits with controls to wear or delete them](docs/screenshots/saved-outfits.png)](docs/screenshots/saved-outfits.png) | [![Outfit planner with description, date, time, occasion, and weather controls](docs/screenshots/planner.png)](docs/screenshots/planner.png) |
+
+[See an example of three generated dinner outfit recommendations](docs/screenshots/planner-results.jpg).
+
 ## New in this version
 
 - **Upload → matching illustration:** Upload a clothing photo and sample its main and accent
